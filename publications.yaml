@@ -1,6 +1,6 @@
 # Publications data for Patrick E. McKnight, Ph.D.
 # Complete CV data - single source of truth for all documents
-# Last updated: 2026-01-29
+# Last updated: 2026-12-22
 
 # Identifiers
 scholar_id: "sH44LC4AAAAJ"
@@ -132,6 +132,12 @@ publications:
       category: "methodology"
 
   articles:
+    - authors: "Gross, M.E., Kashdan, T.B., McKnight, P.E., & Schooler, J.W."
+      year: 2026
+      title: "Asking questions to get curious: A novel method to measure and induce state curiosity"
+      journal: "Emotion"
+      status: "in press"
+      category: "curiosity"
     - authors: "Kashdan, T.B., McKnight, P.E., & Harrison, S.H."
       year: 2026
       title: "Curiosity at work: A productive inefficiency model"
